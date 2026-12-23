@@ -4,7 +4,8 @@ import LanguageSwitcher from '../ui/LanguageSwitcher';
 import { useTranslation } from '../../translations';
 
 const Header = () => {
-  const { t } = useTranslation();
+  const { t, language } = useTranslation();
+  const isEnglish = language === 'en';
   const location = useLocation();
   const isHomePage = location.pathname === '/';
   const [isScrolled, setIsScrolled] = useState(false);
@@ -112,18 +113,12 @@ const Header = () => {
       homePath: '/',
       hasDropdown: true,
       dropdownItems: [
-        { 
-          href: '/services/virtuelle-assistenz', 
-          text: t('nav.virtuelleAssistenz'),
-          englishHref: '/services/virtual-assistance',
-          englishText: t('nav.virtualAssistance')
-        },
-        { 
-          href: '/services/media-rights', 
-          text: t('nav.mediaRights'),
-          englishHref: '/services/publishing-media-rights',
-          englishText: t('nav.publishingMediaRights')
-        }
+        isEnglish
+          ? { href: '/services/virtual-assistance', text: t('nav.virtualAssistance') }
+          : { href: '/services/virtuelle-assistenz', text: t('nav.virtuelleAssistenz') },
+        isEnglish
+          ? { href: '/services/publishing-media-rights', text: t('nav.publishingMediaRights') }
+          : { href: '/services/media-rights', text: t('nav.mediaRights') }
       ]
     },
     { href: '#about', text: t('nav.about'), homePath: '/' },

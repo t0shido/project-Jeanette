@@ -24,6 +24,7 @@ export const LanguageProvider = ({ children }) => {
   // Save language to localStorage when it changes
   useEffect(() => {
     localStorage.setItem('language', language);
+    document.documentElement.lang = language;
   }, [language]);
 
   const toggleLanguage = () => {
