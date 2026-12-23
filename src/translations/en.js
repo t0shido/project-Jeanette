@@ -32,7 +32,7 @@ export const en = {
       title: "My Expertise",
       description: "As a trained freight forwarding clerk with additional experience in media rights management, I bring valuable knowledge from various fields.",
       items: [
-        "Freight & Logistics: Organization of transport processes, document management, handling of shipping processes",
+        "Freight and Logistics: Organization of transport processes, document management, handling of shipping processes",
         "Media Rights Management: Administration and verification of image rights, license management",
         "Administration: Data maintenance, processing of procedures, communication with various interfaces"
       ]

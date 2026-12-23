@@ -36,7 +36,7 @@ const About = memo(() => {
                     As a trained <strong>freight forwarding clerk</strong> with additional experience in <strong>media rights management</strong>, I bring valuable knowledge from various fields.
                   </p>
                   <ul className="about-list">
-                    <li><strong>Freight & Logistics:</strong> Organization of transport processes, document management, handling of shipping processes</li>
+                    <li><strong>Freight and Logistics:</strong> Organization of transport processes, document management, handling of shipping processes</li>
                     <li><strong>Media Rights Management:</strong> Administration and verification of image rights, license management</li>
                     <li><strong>Administration:</strong> Data maintenance, processing of procedures, communication with various interfaces</li>
                   </ul>

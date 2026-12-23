@@ -36,7 +36,7 @@ const About = memo(() => {
                     Als ausgebildete <strong>Speditionskauffrau</strong> mit zusätzlicher Erfahrung im <strong>Medienrechtsmanagement</strong> bringe ich wertvolle Kenntnisse aus verschiedenen Bereichen mit.
                   </p>
                   <ul className="about-list">
-                    <li><strong>Spedition & Logistik:</strong> Organisation von Transportabläufen, Dokumentenmanagement, Abwicklung von Versandprozessen</li>
+                    <li><strong>Spedition und Logistik:</strong> Organisation von Transportabläufen, Dokumentenmanagement, Abwicklung von Versandprozessen</li>
                     <li><strong>Medienrechtsmanagement:</strong> Verwaltung und Prüfung von Bildrechten, Lizenzmanagement</li>
                     <li><strong>Administration:</strong> Datenpflege, Bearbeitung von Vorgängen, Kommunikation mit verschiedenen Schnittstellen</li>
                   </ul>

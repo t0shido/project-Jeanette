@@ -1,4 +1,5 @@
-import React from 'react';
+import React, { useEffect } from 'react';
+import { useLocation } from 'react-router-dom';
 
 // Section Components
 import { useLanguage } from '../contexts/LanguageContext';
@@ -20,6 +21,11 @@ import ContactEN from '../components/sections/en/Contact';
 const Home = () => {
   const { language } = useLanguage();
   const isGerman = language === 'de';
+  const { hash } = useLocation();
+
+  useEffect(() => {
+    if (hash) document.querySelector(hash)?.scrollIntoView();
+  }, [hash]);
 
   return (
     <>

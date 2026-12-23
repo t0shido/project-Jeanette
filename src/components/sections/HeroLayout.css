@@ -1,0 +1,240 @@
+.intro {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.06fr);
+  min-height: min(49rem, calc(100svh - 7rem));
+  margin-top: 7rem;
+  background: var(--neutral-100);
+}
+
+.intro-panel {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 3.5rem clamp(2rem, 4vw, 4rem);
+  background: var(--neutral-50);
+}
+
+.intro-column {
+  width: 100%;
+  max-width: 34rem;
+  text-align: center;
+}
+
+.intro-portrait {
+  display: block;
+  width: clamp(16rem, 21vw, 18rem);
+  height: clamp(16rem, 21vw, 18rem);
+  margin: 0 auto;
+  object-fit: cover;
+  object-position: center 40%;
+  border: 5px solid var(--white);
+  border-radius: 50%;
+  box-shadow: 0 12px 32px rgba(67, 58, 50, 0.12);
+}
+
+.intro-headline {
+  max-width: 32rem;
+  margin: 1.9rem auto 1.15rem;
+  color: var(--neutral-900);
+  font-family: 'Playfair Display', serif;
+  font-size: clamp(2.35rem, 3.5vw, 3.4rem);
+  font-weight: 400;
+  line-height: 1.17;
+  letter-spacing: -0.025em;
+  text-wrap: balance;
+}
+
+.intro-headline em {
+  display: block;
+  font: inherit;
+}
+
+.intro-tagline {
+  max-width: 25rem;
+  margin: 0 auto 1.75rem;
+  color: var(--neutral-700);
+  font-size: 1rem;
+  font-weight: 400;
+  line-height: 1.7;
+  text-wrap: balance;
+}
+
+.intro-cta {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 1.2rem;
+  min-height: 3rem;
+  padding: 0.85rem 1.6rem;
+  border-radius: 0.5rem;
+  background: var(--neutral-900);
+  color: var(--white);
+  font-weight: 500;
+  transition: background-color 0.2s ease;
+}
+
+.intro-cta:hover {
+  background: var(--neutral-700);
+  color: var(--white);
+}
+
+.intro-cta span {
+  font-size: 1.35rem;
+  line-height: 0.75;
+}
+
+.intro-cta:focus-visible {
+  outline: 3px solid var(--primary-500);
+  outline-offset: 4px;
+}
+
+.intro-visual {
+  position: relative;
+  min-height: 100%;
+  overflow: hidden;
+}
+
+.intro-scene {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: 66% center;
+}
+
+@media (max-width: 1000px) {
+  .intro {
+    grid-template-columns: 1fr;
+    grid-template-rows: minmax(17rem, 35vw) auto;
+    min-height: 0;
+  }
+
+  .intro-visual {
+    grid-row: 1;
+  }
+
+  .intro-panel {
+    grid-row: 2;
+    justify-content: center;
+    padding: 0 2rem 4rem;
+  }
+
+  .intro-column {
+    max-width: 42rem;
+    text-align: center;
+  }
+
+  .intro-portrait {
+    position: relative;
+    width: 15rem;
+    height: 15rem;
+    margin: -7rem auto 0;
+  }
+
+  .intro-headline,
+  .intro-tagline {
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+  .intro-headline {
+    font-size: clamp(2.3rem, 5vw, 3.25rem);
+  }
+}
+
+@media (max-width: 768px) {
+  .intro {
+    margin-top: 5.6rem;
+    grid-template-rows: 15rem auto;
+  }
+
+  .intro-panel {
+    padding: 0 1.5rem 3.75rem;
+  }
+
+  .intro-portrait {
+    width: 15rem;
+    height: 15rem;
+    margin-top: -5.75rem;
+  }
+
+  .intro-headline {
+    font-size: clamp(2rem, 8.5vw, 2.75rem);
+    margin-top: 1.65rem;
+    margin-bottom: 1rem;
+  }
+
+  .intro-tagline {
+    font-size: 0.95rem;
+  }
+}
+
+@media (max-width: 380px) {
+  .intro {
+    grid-template-rows: 13rem auto;
+  }
+
+  .intro-portrait {
+    width: 13.5rem;
+    height: 13.5rem;
+    margin-top: -5rem;
+  }
+}
+
+.intro-panel {
+  background: linear-gradient(160deg, var(--neutral-50), var(--neutral-100));
+}
+
+.intro-portrait {
+  outline: 1px solid var(--primary-400);
+  outline-offset: 10px;
+}
+
+.intro-headline::after {
+  content: '';
+  display: block;
+  width: 3.5rem;
+  height: 2px;
+  margin: 1.25rem auto 0;
+  background: var(--primary-400);
+}
+
+.intro-tagline {
+  font-size: 0.8rem;
+  font-weight: 500;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+}
+
+.intro-cta {
+  border-radius: 999px;
+  padding-inline: 2rem;
+  box-shadow: 0 10px 24px rgba(67, 58, 50, 0.22);
+}
+
+@media (min-width: 1001px) {
+  .intro-column {
+    max-width: 31rem;
+    padding: 3.5rem 2rem 2.5rem;
+    border: 1px solid var(--primary-200);
+    border-radius: 1.5rem;
+    background: rgba(255, 255, 255, 0.65);
+    box-shadow: 0 24px 60px rgba(67, 58, 50, 0.08);
+  }
+}
+
+@media (min-width: 1001px) {
+  .intro-panel {
+    padding-block: 1.25rem;
+  }
+
+  .intro-column {
+    padding: 2.5rem 2rem 1.75rem;
+  }
+
+  .intro-headline {
+    margin-top: 1.5rem;
+  }
+}

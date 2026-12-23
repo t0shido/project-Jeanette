@@ -32,7 +32,7 @@ export const de = {
       title: "Meine Expertise",
       description: "Als ausgebildete Speditionskauffrau mit zusätzlicher Erfahrung im Medienrechtsmanagement bringe ich wertvolle Kenntnisse aus verschiedenen Bereichen mit.",
       items: [
-        "Spedition & Logistik: Organisation von Transportabläufen, Dokumentenmanagement, Abwicklung von Versandprozessen",
+        "Spedition und Logistik: Organisation von Transportabläufen, Dokumentenmanagement, Abwicklung von Versandprozessen",
         "Medienrechtsmanagement: Verwaltung und Prüfung von Bildrechten, Lizenzmanagement",
         "Administration: Datenpflege, Bearbeitung von Vorgängen, Kommunikation mit verschiedenen Schnittstellen"
       ]
